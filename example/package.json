@@ -1,0 +1,18 @@
+{
+  "name": "react-dice-pro-example",
+  "homepage": ".",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "dev": "webpack serve",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "react": "file:../node_modules/react",
+    "react-dice-pro": "file:..",
+    "react-dom": "file:../node_modules/react-dom"
+  },
+  "devDependencies": {
+    "mini-css-extract-plugin": "^2.10.0"
+  }
+}
