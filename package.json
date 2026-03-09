@@ -1,6 +1,6 @@
 {
   "name": "react-dice-pro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The best React dice component 🎲",
   "main": "dist/index.js",
   "source": "src/index.ts",
