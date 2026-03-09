@@ -13,6 +13,13 @@
     "build": "webpack --mode production",
     "prepare": "npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IvanAdmaers/react-dice-pro"
+  },
+  "bugs": {
+    "url": "https://github.com/IvanAdmaers/react-dice-pro/issues"
+  },
   "keywords": [
     "react",
     "dice",
