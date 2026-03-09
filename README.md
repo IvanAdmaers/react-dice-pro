@@ -45,19 +45,19 @@ yarn add react-dice-pro
 ```tsx
 import { useState } from 'react';
 
-import { DicePro } from 'react-dice-pro';
+import { DicePro, IDiceFace } from 'react-dice-pro';
 
 const App = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [rollTrigger, setRollTrigger] = useState(0);
-  const [targetFace, setTargetFace] = useState<null | number>(null);
+  const [targetFace, setTargetFace] = useState<null | IDiceFace>(null);
 
   const handlePlay = () => {
     if (isPlaying === true) {
       return;
     }
 
-    const randomInt = getRandomInt(1, 6);
+    const randomInt = getRandomInt(1, 6) as IDiceFace;
 
     setIsPlaying(true);
 
