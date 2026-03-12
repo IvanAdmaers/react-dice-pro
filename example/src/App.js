@@ -14,11 +14,13 @@ const App = () => {
   const [targetFace, setTargetFace] = useState(null);
 
   useEffect(() => {
+    const isMobile = window.screen.width < 700;
+
     Particles.init({
       selector: '#particles-js',
       color: '#ffffff',
       connectParticles: true,
-      maxParticles: 120,
+      maxParticles: isMobile === true ? 30 : 110,
       sizeVariations: 3,
       speed: 0.4,
       onClick: { enable: true, mode: 'push' },

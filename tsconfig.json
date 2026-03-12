@@ -12,5 +12,6 @@
     "sourceMap": true,
     "declaration": true
   },
-  "include": ["./src/", "./declaration.d.ts"]
+  "include": ["./src/", "./declaration.d.ts"],
+  "exclude": ["src/**/*.test.tsx", "src/**/*.test.ts", "src/**/*.test.js"]
 }

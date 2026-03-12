@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import classNames from 'classnames';
+
+import { classNames } from '../../libs/classNames';
 
 import * as styles from './Dice.module.css';
 
